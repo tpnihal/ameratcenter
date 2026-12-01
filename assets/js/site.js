@@ -36,12 +36,21 @@
   // WhatsApp links with prefilled text
   d.querySelectorAll('[data-wa]').forEach(function (a) { a.href = wa(a.getAttribute('data-wa')); a.target = '_blank'; a.rel = 'noopener'; });
 
+  // Analytics: count WhatsApp and phone clicks as leads
+  d.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href]'); if (!a || typeof window.gtag !== 'function') return;
+    var h = a.getAttribute('href') || '';
+    if (h.indexOf('wa.me') > -1) window.gtag('event', 'generate_lead', { method: 'whatsapp', page_path: location.pathname });
+    else if (h.indexOf('tel:') === 0) window.gtag('event', 'generate_lead', { method: 'phone', page_path: location.pathname });
+  });
+
   // Request form -> WhatsApp
   d.querySelectorAll('form.req').forEach(function (f) {
     f.addEventListener('submit', function (e) {
       e.preventDefault();
       var n = (f.querySelector('[name=name]') || {}).value || '', s = (f.querySelector('[name=svc]') || {}).value || '', m = (f.querySelector('[name=msg]') || {}).value || '';
       var t = 'Hi, my name is ' + n.trim() + '. I need help with: ' + s + (m.trim() ? '. ' + m.trim() : '');
+      if (typeof window.gtag === 'function') window.gtag('event', 'generate_lead', { method: 'form', page_path: location.pathname });
       window.open(wa(t), '_blank', 'noopener');
       var note = f.querySelector('.note'); if (note) note.textContent = 'WhatsApp should open with your message. If it didn’t, message us on +971 55 242 5852.';
     });
