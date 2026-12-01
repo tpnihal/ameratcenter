@@ -1,0 +1,557 @@
+[
+ {
+  "slug": "visa-services",
+  "name": "Visa Services",
+  "icon": "i-pass",
+  "featured": 1,
+  "short": "Employment, family, tourist and other UAE visas, processed quickly and correctly.",
+  "title": "UAE Visa Services in Ras Al Khaimah | Amerat Centre",
+  "desc": "Employment, family, visit and residence visa services in Ras Al Khaimah. Amerat Centre prepares, submits and follows up on your UAE visa application.",
+  "h1": "UAE visa services in Ras Al Khaimah",
+  "intro": [
+   "Getting a UAE visa means the right application type, the right documents and the right order of steps. One mistake can mean a rejection, a fine or weeks of delay. Amerat Centre takes care of the whole process for you, from choosing the correct visa to handing over the approved document.",
+   "We work with individuals, families and companies in Ras Al Khaimah and across all Emirates, and we explain every step in plain language before we start."
+  ],
+  "handle": [
+   "New employment (work) visas and entry permits",
+   "Family and dependent visas for spouses, children and parents",
+   "Tourist and visit visas for relatives and friends",
+   "Residence visa stamping and medical fitness appointments",
+   "Visa status change inside the UAE",
+   "Visa renewals and cancellations"
+  ],
+  "docs": [
+   "Passport copy, valid for at least six months",
+   "Recent passport-size photo with a white background",
+   "Emirates ID copy of the sponsor (for family or employment visas)",
+   "Supporting documents for your visa type, such as a labour contract, tenancy contract or attested certificates"
+  ],
+  "faqs": [
+   [
+    "Which visa do I need?",
+    "It depends on why you are coming to the UAE, how long you will stay and who is sponsoring you. Send us a short message on WhatsApp and we will tell you the right visa and the documents for it."
+   ],
+   [
+    "Can you apply for a visa if I am outside the UAE?",
+    "Yes. Many entry permits can be applied for while the applicant is abroad. We prepare the application here and send you the approved permit."
+   ],
+   [
+    "How long does a UAE visa take?",
+    "Processing time depends on the visa type and the government authority. We give you a realistic timeline before we submit and keep you updated until it is issued."
+   ]
+  ],
+  "related": [
+   "family-visa",
+   "immigration-applications",
+   "visa-renewal-cancellation"
+  ]
+ },
+ {
+  "slug": "family-visa",
+  "name": "Family Visa",
+  "icon": "i-fam",
+  "featured": 1,
+  "short": "End-to-end support to sponsor your spouse, children or parents in the UAE.",
+  "title": "Family Visa Services in Ras Al Khaimah | Amerat Centre",
+  "desc": "Sponsor your wife, husband, children or parents in the UAE. Amerat Centre handles family visa applications, medical, Emirates ID and stamping in RAK.",
+  "h1": "Family visa services in Ras Al Khaimah",
+  "intro": [
+   "Bringing your family to the UAE should feel like good news, not paperwork. Amerat Centre handles the full family residence visa process, from the entry permit to the medical test, Emirates ID and final visa.",
+   "We check your eligibility first, so you know exactly what is needed before you pay any government fees."
+  ],
+  "handle": [
+   "Entry permits for spouses, children and parents",
+   "Status change for family members already in the UAE",
+   "Medical fitness test and Emirates ID biometrics booking",
+   "Residence visa issuance and renewal for dependents",
+   "Newborn baby visa and passport follow-up",
+   "Family visa cancellation"
+  ],
+  "docs": [
+   "Sponsor's passport, residence visa and Emirates ID",
+   "Passport copies and photos of each family member",
+   "Attested marriage certificate (for spouse visas)",
+   "Attested birth certificates (for children)",
+   "Salary certificate or labour contract, and tenancy contract (Ejari or equivalent)"
+  ],
+  "faqs": [
+   [
+    "What salary do I need to sponsor my family?",
+    "Generally a sponsor needs a monthly salary of at least AED 4,000, or AED 3,000 plus company-provided accommodation. Rules can change and some cases differ, so we confirm your eligibility before applying."
+   ],
+   [
+    "Do my marriage and birth certificates need attestation?",
+    "Yes, certificates issued outside the UAE usually need attestation from the issuing country and the UAE Ministry of Foreign Affairs. We can guide you through it."
+   ],
+   [
+    "Can I sponsor my parents?",
+    "Yes, parents can be sponsored if you meet the income and housing requirements. Additional documents and a deposit may be required."
+   ]
+  ],
+  "related": [
+   "visa-services",
+   "emirates-id",
+   "immigration-applications"
+  ]
+ },
+ {
+  "slug": "company-formation",
+  "name": "Company Formation",
+  "icon": "i-bld",
+  "featured": 1,
+  "short": "Professional help starting your business in the UAE, from licence to visas.",
+  "title": "Company Formation in Ras Al Khaimah | Business Setup | Amerat Centre",
+  "desc": "Start your business in Ras Al Khaimah. Amerat Centre helps with trade licence, mainland or free zone setup, company documents and investor and staff visas.",
+  "h1": "Company formation and business setup in Ras Al Khaimah",
+  "intro": [
+   "Ras Al Khaimah is one of the most cost-effective places in the UAE to start a business. Amerat Centre helps you choose the right setup, prepares your documents and follows up with the authorities until your licence and visas are ready.",
+   "Whether you are a first-time entrepreneur or an established company opening a new branch, we keep the process clear and organised."
+  ],
+  "handle": [
+   "Advice on mainland or free zone setup and business activity",
+   "Trade name reservation and initial approval",
+   "Trade licence application and renewal",
+   "Memorandum of Association and company documents",
+   "Establishment card and immigration file",
+   "Investor, partner and employee visas"
+  ],
+  "docs": [
+   "Passport copies of all shareholders and managers",
+   "Passport-size photos",
+   "Proposed trade names and business activities",
+   "Tenancy contract or office lease (for mainland companies)"
+  ],
+  "faqs": [
+   [
+    "Should I choose a mainland or a free zone company?",
+    "Mainland companies can trade directly across the UAE market, while free zone companies offer simpler setup and full ownership inside their zone. We explain both based on your activity and budget."
+   ],
+   [
+    "Can you also arrange visas for my staff?",
+    "Yes. Once the company is licensed, we open the immigration file and process investor and employee visas."
+   ],
+   [
+    "Do you renew trade licences?",
+    "Yes, we handle licence renewals and the related immigration and labour updates every year."
+   ]
+  ],
+  "related": [
+   "tasheel-services",
+   "visa-services",
+   "documents-clearing"
+  ]
+ },
+ {
+  "slug": "gdrfa-services",
+  "name": "GDRFA Services",
+  "icon": "i-shield",
+  "featured": 0,
+  "short": "Expert handling of General Directorate of Residency and Foreigners Affairs applications.",
+  "title": "GDRFA Services in Ras Al Khaimah | Residency Applications | Amerat Centre",
+  "desc": "GDRFA and ICP residency services in RAK: entry permits, visa stamping, status change, fines and absconding enquiries. Handled by Amerat Centre.",
+  "h1": "GDRFA and residency services",
+  "intro": [
+   "The General Directorate of Residency and Foreigners Affairs (GDRFA) and the Federal Authority for Identity, Citizenship, Customs and Port Security (ICP) handle residency and entry for foreigners in the UAE. Their systems are detailed and every application has to be exactly right.",
+   "Amerat Centre submits and follows up on your residency applications so you don't have to deal with portals, rejections and missing documents yourself."
+  ],
+  "handle": [
+   "Entry permits and residence visa applications",
+   "Residence visa stamping and renewals",
+   "Status change and visa extensions",
+   "Overstay fines enquiries and settlement",
+   "Absconding report enquiries",
+   "Travel and residency status checks"
+  ],
+  "docs": [
+   "Passport copy and photo",
+   "Current visa or entry permit copy",
+   "Emirates ID copy, if available",
+   "Sponsor documents, depending on the application"
+  ],
+  "faqs": [
+   [
+    "What is the difference between GDRFA and ICP?",
+    "GDRFA handles residency in Dubai, while ICP covers the other Emirates including Ras Al Khaimah. We submit to the correct authority for your case."
+   ],
+   [
+    "Can you check if I have fines or a ban?",
+    "Yes. Share your passport details and we will check your status and explain the next steps."
+   ],
+   [
+    "My application was rejected. Can you help?",
+    "Yes. We review the rejection reason, correct the application and resubmit where possible."
+   ]
+  ],
+  "related": [
+   "immigration-applications",
+   "uae-ban-removal",
+   "out-pass"
+  ]
+ },
+ {
+  "slug": "documents-clearing",
+  "name": "Documents Clearing",
+  "icon": "i-doc",
+  "featured": 0,
+  "short": "Fast and accurate processing of government-related documents.",
+  "title": "Documents Clearing and Typing Services in RAK | Amerat Centre",
+  "desc": "Typing and documents clearing in Ras Al Khaimah. Amerat Centre prepares, submits and follows up on government documents for individuals and companies.",
+  "h1": "Documents clearing and typing services",
+  "intro": [
+   "Government transactions in the UAE often need typed applications, supporting papers and visits to more than one office. Amerat Centre is a typing and documents clearing centre, which means we prepare your paperwork correctly and follow it through to approval.",
+   "Individuals and businesses in Ras Al Khaimah trust us with their routine and urgent government work."
+  ],
+  "handle": [
+   "Typing of government applications in Arabic and English",
+   "Submission and follow-up with government departments",
+   "Certificate attestation follow-up",
+   "Labour, immigration and municipality transactions",
+   "Company PRO services",
+   "Document collection and delivery coordination"
+  ],
+  "docs": [
+   "Depends on the transaction. Send us a photo of what you have and we tell you what is missing."
+  ],
+  "faqs": [
+   [
+    "What is a documents clearing service?",
+    "A clearing agent prepares and submits your government paperwork and follows up on it, so you don't need to visit each department yourself."
+   ],
+   [
+    "Do you work with companies?",
+    "Yes. We handle regular PRO work for companies, including visas, labour and licence transactions."
+   ],
+   [
+    "Can I send my documents by WhatsApp?",
+    "Yes. Send clear photos or PDFs on WhatsApp and we check them before you visit the office."
+   ]
+  ],
+  "related": [
+   "tasheel-services",
+   "company-formation",
+   "gdrfa-services"
+  ]
+ },
+ {
+  "slug": "immigration-applications",
+  "name": "Immigration Applications",
+  "icon": "i-stamp",
+  "featured": 0,
+  "short": "Residency applications, visa renewals and cancellations.",
+  "title": "Immigration Applications in Ras Al Khaimah | Amerat Centre",
+  "desc": "Residency applications, visa renewals and cancellations handled by Amerat Centre in Ras Al Khaimah, for individuals, families and companies.",
+  "h1": "Immigration applications",
+  "intro": [
+   "From your first residency application to renewals and cancellations, Amerat Centre manages your immigration file with care. We keep track of dates, documents and requirements so your status stays valid.",
+   "We help employees, family sponsors and companies across Ras Al Khaimah and the other Emirates."
+  ],
+  "handle": [
+   "New residency applications",
+   "Residence visa renewals",
+   "Visa cancellations for employees and dependents",
+   "Establishment card applications and renewals",
+   "Passport information updates",
+   "Status enquiries and follow-up"
+  ],
+  "docs": [
+   "Passport and current visa copy",
+   "Emirates ID copy",
+   "Photo with white background",
+   "Sponsor or company documents as required"
+  ],
+  "faqs": [
+   [
+    "When should I renew my residence visa?",
+    "Start the renewal before your visa expires to avoid overstay fines. We can remind you and prepare the renewal in advance."
+   ],
+   [
+    "Is there a grace period after cancellation?",
+    "A grace period usually applies after a visa is cancelled, but its length depends on the visa type. We confirm it for your case."
+   ],
+   [
+    "Can you handle immigration for my company's staff?",
+    "Yes. We handle new visas, renewals and cancellations for company employees."
+   ]
+  ],
+  "related": [
+   "visa-renewal-cancellation",
+   "gdrfa-services",
+   "visa-services"
+  ]
+ },
+ {
+  "slug": "emirates-id",
+  "name": "Emirates ID",
+  "icon": "i-id",
+  "featured": 0,
+  "short": "New Emirates ID applications, renewals and typing.",
+  "title": "Emirates ID Application and Renewal in RAK | Amerat Centre",
+  "desc": "New Emirates ID, renewal and replacement applications typed and submitted by Amerat Centre in Ras Al Khaimah, with biometrics appointment support.",
+  "h1": "Emirates ID applications and renewals",
+  "intro": [
+   "Every UAE resident needs a valid Emirates ID. Amerat Centre types and submits your Emirates ID application with ICP, whether it is new, a renewal or a replacement for a lost or damaged card.",
+   "We also tell you whether you need to give biometrics and help you book the appointment."
+  ],
+  "handle": [
+   "New Emirates ID applications with a residence visa",
+   "Emirates ID renewal",
+   "Replacement for lost or damaged cards",
+   "Updating details on your Emirates ID",
+   "Biometrics appointment guidance",
+   "Application status follow-up"
+  ],
+  "docs": [
+   "Passport copy with valid residence visa",
+   "Recent passport-size photo",
+   "Old Emirates ID (for renewal or replacement)"
+  ],
+  "faqs": [
+   [
+    "How long does an Emirates ID take?",
+    "After the application and any biometrics, the card is usually ready within a few working days. We track it for you."
+   ],
+   [
+    "What if I lost my Emirates ID?",
+    "We apply for a replacement card. A police report may be needed in some cases."
+   ],
+   [
+    "Is the Emirates ID renewed with the visa?",
+    "Yes, the Emirates ID is usually renewed together with the residence visa, and we can do both."
+   ]
+  ],
+  "related": [
+   "family-visa",
+   "visa-renewal-cancellation",
+   "immigration-applications"
+  ]
+ },
+ {
+  "slug": "vehicle-approval",
+  "name": "Vehicle Approval",
+  "icon": "i-car",
+  "featured": 0,
+  "short": "Assistance with vehicle registration and approval processes.",
+  "title": "Vehicle Registration and Approval Services in RAK | Amerat Centre",
+  "desc": "Help with vehicle registration, renewal, ownership transfer and approval paperwork in Ras Al Khaimah. Amerat Centre prepares and follows up for you.",
+  "h1": "Vehicle registration and approval services",
+  "intro": [
+   "Registering, renewing or transferring a vehicle involves insurance, testing and traffic department paperwork. Amerat Centre prepares the documents and guides you through each step so you get it done in one go.",
+   "We help both individual owners and companies with fleets."
+  ],
+  "handle": [
+   "Vehicle registration and renewal paperwork",
+   "Ownership transfer documents",
+   "Approval letters and no-objection paperwork",
+   "Traffic file and fines enquiries",
+   "Company vehicle transactions"
+  ],
+  "docs": [
+   "Emirates ID and driving licence",
+   "Vehicle registration card (Mulkiya)",
+   "Valid vehicle insurance",
+   "Passing certificate from vehicle testing, if required"
+  ],
+  "faqs": [
+   [
+    "Can you transfer ownership of a car?",
+    "Yes, we prepare the transfer paperwork for buyer and seller and tell you what each party needs to bring."
+   ],
+   [
+    "Do you handle company vehicles?",
+    "Yes, we handle registration and renewal paperwork for company-owned vehicles."
+   ],
+   [
+    "Can you check traffic fines?",
+    "Yes, we can check fines on a traffic file and explain how to settle them."
+   ]
+  ],
+  "related": [
+   "documents-clearing",
+   "company-formation",
+   "gdrfa-services"
+  ]
+ },
+ {
+  "slug": "uae-ban-removal",
+  "name": "UAE Ban Removal",
+  "icon": "i-unlock",
+  "featured": 0,
+  "short": "Help removing employment and residency bans.",
+  "title": "UAE Ban Removal | Labour and Immigration Ban Help | Amerat Centre",
+  "desc": "Check and remove UAE labour and immigration bans. Amerat Centre in Ras Al Khaimah reviews your case and handles the ban lifting application.",
+  "h1": "UAE ban removal",
+  "intro": [
+   "A labour or immigration ban can stop you from getting a new job or visa in the UAE. Many bans can be lifted when the right application is made with the right documents.",
+   "Amerat Centre first checks your status, explains what type of ban you have, and then handles the application to remove it where possible."
+  ],
+  "handle": [
+   "Checking for labour and immigration bans",
+   "Labour ban lifting applications",
+   "Immigration ban and absconding case follow-up",
+   "Settling related fines",
+   "New visa application after the ban is lifted"
+  ],
+  "docs": [
+   "Passport copy",
+   "Old visa and Emirates ID copies, if available",
+   "Any letters or reports about the ban"
+  ],
+  "faqs": [
+   [
+    "How do I know if I have a ban?",
+    "Send us your passport details and we check your labour and immigration status."
+   ],
+   [
+    "Can every ban be removed?",
+    "Not every ban can be lifted. It depends on the reason and the authority that issued it. We tell you honestly what is possible before you pay."
+   ],
+   [
+    "Can I get a new visa after the ban is removed?",
+    "Yes, once the ban is lifted we can process your new visa."
+   ]
+  ],
+  "related": [
+   "gdrfa-services",
+   "out-pass",
+   "immigration-applications"
+  ]
+ },
+ {
+  "slug": "out-pass",
+  "name": "Out Pass",
+  "icon": "i-plane",
+  "featured": 0,
+  "short": "Simplified processing of out pass applications.",
+  "title": "Out Pass Application in the UAE | Amerat Centre RAK",
+  "desc": "Need to leave the UAE with an overstay or visa problem? Amerat Centre in Ras Al Khaimah processes out pass applications and settles related fines.",
+  "h1": "Out pass applications",
+  "intro": [
+   "An out pass is an exit permit that allows a person to leave the UAE when their visa status is not regular, for example after an overstay. Getting it right matters, because mistakes can delay your travel.",
+   "Amerat Centre checks your status, settles any fines that apply and processes the out pass application so you can travel."
+  ],
+  "handle": [
+   "Status and overstay checks",
+   "Overstay fine calculation and settlement",
+   "Out pass application",
+   "Absconding case follow-up",
+   "Travel date guidance"
+  ],
+  "docs": [
+   "Passport (or emergency travel document from your embassy)",
+   "Copy of last visa, if available",
+   "Flight ticket or booking"
+  ],
+  "faqs": [
+   [
+    "Who needs an out pass?",
+    "People who need to leave the UAE without a valid residence or visit visa, such as overstayers or those with absconding cases, usually need an out pass."
+   ],
+   [
+    "Do I need a flight ticket first?",
+    "In most cases a confirmed ticket is required when the out pass is issued. We advise you on timing before you book."
+   ],
+   [
+    "Can I come back to the UAE later?",
+    "It depends on your case. Some exits come with a ban, others don't. We check and explain before you leave."
+   ]
+  ],
+  "related": [
+   "uae-ban-removal",
+   "gdrfa-services",
+   "visa-services"
+  ]
+ },
+ {
+  "slug": "tasheel-services",
+  "name": "Tasheel Services",
+  "icon": "i-doc",
+  "featured": 0,
+  "short": "Tasheel typing and MOHRE transactions for workers and employers.",
+  "title": "Tasheel Services in Ras Al Khaimah | MOHRE Transactions | Amerat Centre",
+  "desc": "Tasheel and MOHRE services in RAK: work permits, labour contracts, labour cards, salary and establishment transactions. Typed and followed up by Amerat Centre.",
+  "h1": "Tasheel and MOHRE services",
+  "intro": [
+   "Tasheel services cover the labour transactions of the Ministry of Human Resources and Emiratisation (MOHRE). Employers and workers use them for work permits, labour contracts and establishment records.",
+   "Amerat Centre types and submits your MOHRE transactions and follows them up until they are approved."
+  ],
+  "handle": [
+   "New work permits and labour cards",
+   "Labour contract typing and renewal",
+   "Work permit cancellation",
+   "Establishment card and MOHRE company file updates",
+   "Salary certificate and labour enquiries",
+   "Labour complaint guidance"
+  ],
+  "docs": [
+   "Passport and visa copy of the employee",
+   "Photo with white background",
+   "Company trade licence and establishment details (for employers)"
+  ],
+  "faqs": [
+   [
+    "What is Tasheel?",
+    "Tasheel is the name used for MOHRE service centres that process labour transactions such as work permits and labour contracts."
+   ],
+   [
+    "Can you renew a labour contract?",
+    "Yes, we type and submit labour contract renewals together with the visa renewal."
+   ],
+   [
+    "Do you work with small businesses?",
+    "Yes, we handle MOHRE work for companies of every size."
+   ]
+  ],
+  "related": [
+   "company-formation",
+   "documents-clearing",
+   "visa-services"
+  ]
+ },
+ {
+  "slug": "visa-renewal-cancellation",
+  "name": "Visa Renewal & Cancellation",
+  "icon": "i-clock",
+  "featured": 0,
+  "short": "Renew or cancel residence visas on time, without fines.",
+  "title": "Visa Renewal and Cancellation in Ras Al Khaimah | Amerat Centre",
+  "desc": "Renew or cancel UAE residence visas for yourself, your family or your staff. Amerat Centre in RAK handles medical, Emirates ID and cancellation paperwork.",
+  "h1": "Visa renewal and cancellation",
+  "intro": [
+   "Letting a residence visa expire leads to daily fines. Amerat Centre renews your visa on time, including the medical test and Emirates ID, or cancels it properly when you leave a job or the country.",
+   "We handle renewals and cancellations for employees, family members and company staff."
+  ],
+  "handle": [
+   "Residence visa renewal",
+   "Medical fitness test and Emirates ID renewal",
+   "Family visa renewal",
+   "Employee visa cancellation",
+   "Family visa cancellation",
+   "Status check after cancellation"
+  ],
+  "docs": [
+   "Passport and current visa copy",
+   "Emirates ID",
+   "Photo with white background",
+   "Tenancy contract or labour contract, depending on visa type"
+  ],
+  "faqs": [
+   [
+    "How early can I renew my visa?",
+    "Renewal can usually start before expiry. We recommend starting at least a few weeks before, so there is time for the medical and Emirates ID."
+   ],
+   [
+    "What happens if my visa expires?",
+    "Overstay fines start after the grace period ends. Contact us and we help you renew or regularise your status."
+   ],
+   [
+    "Do you cancel visas for companies?",
+    "Yes, we cancel employee visas and work permits for companies."
+   ]
+  ],
+  "related": [
+   "immigration-applications",
+   "emirates-id",
+   "family-visa"
+  ]
+ }
+]
