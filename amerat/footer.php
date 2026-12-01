@@ -30,7 +30,7 @@
 <li><?php echo esc_html($b['street']); ?>, <?php echo esc_html($b['area']); ?>, <?php echo esc_html($b['city']); ?></li>
 </ul></div>
 </div>
-<div class="copy"><span>&copy; <?php echo esc_html(date('Y')); ?> Amerat Centre. All rights reserved.</span><span>Design by <a href="https://a1rank.com" target="_blank" rel="noopener">a1rank.com</a></span></div>
+<div class="copy"><span>&copy; <?php echo esc_html(date('Y')); ?> Amerat Centre. All rights reserved.</span><span>Design &amp; Dev by <a href="https://a1rank.com" target="_blank" rel="noopener">a1rank.com</a></span></div>
 </div>
 </footer>
 <a class="fab" href="<?php echo esc_url(amerat_wa('Hi, I saw your services on the website. Can we discuss now?')); ?>" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><?php echo amerat_icon('i-wa'); ?></a>
