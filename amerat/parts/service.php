@@ -8,7 +8,7 @@ $wa_text = "Hi, I'd like help with " . $s['name'] . '.'; ?>
 <div class="acts rv" style="--d:.16s"><?php echo amerat_wa_link($wa_text, 'btn btn-wa', 'Ask on WhatsApp'); ?><a class="btn btn-line" href="tel:<?php echo esc_attr($b['tel']); ?>"><?php echo amerat_icon('i-ph'); ?>Call now</a></div>
 </div>
 <?php if (file_exists(get_template_directory() . '/assets/img/services/' . $s['slug'] . '.webp')) : ?>
-<figure class="pphoto rv rv-r" style="--d:.12s"><img src="<?php echo esc_url(amerat_img('services/' . $s['slug'] . '.webp')); ?>" width="720" height="900" alt="<?php echo esc_attr(isset($s['photo_alt']) ? $s['photo_alt'] : $s['name'] . ' in Ras Al Khaimah, UAE'); ?>" fetchpriority="high" decoding="async"></figure>
+<figure class="pphoto rv rv-r" style="--d:.12s"><img src="<?php echo esc_url(amerat_img('services/' . $s['slug'] . '.webp') . '?v=' . AMERAT_VER); ?>" width="720" height="900" alt="<?php echo esc_attr(isset($s['photo_alt']) ? $s['photo_alt'] : $s['name'] . ' in Ras Al Khaimah, UAE'); ?>" fetchpriority="high" decoding="async"></figure>
 <?php else : ?>
 <div class="bigseal" aria-hidden="true"><?php echo amerat_icon($s['icon']); ?></div>
 <?php endif; ?>

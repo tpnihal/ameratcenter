@@ -4,7 +4,7 @@
  */
 if (!defined('ABSPATH')) { exit; }
 
-define('AMERAT_VER', '1.0.3');
+define('AMERAT_VER', '1.0.4');
 define('AMERAT_GA', 'G-GE7DNJ17QH');
 
 /* ---------- Data ---------- */
