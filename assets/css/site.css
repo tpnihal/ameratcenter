@@ -180,6 +180,9 @@ ul{margin:0;padding:0}
 .phero .lead{margin-top:18px}
 .bigseal{width:200px;height:200px;border-radius:50%;background:#fff;display:grid;place-items:center;color:var(--gold);box-shadow:0 20px 50px -20px rgba(42,29,16,.3);position:relative;animation:float 6s ease-in-out infinite}
 .bigseal::after{content:"";position:absolute;inset:-12px;border-radius:50%;border:1.5px dashed var(--gold2);animation:spin 30s linear infinite}
+.pphoto{margin:0;width:340px;aspect-ratio:4/4.7;border-radius:999px 999px 28px 28px;overflow:hidden;border:10px solid #fff;box-shadow:0 0 0 1px var(--line),0 30px 60px -30px rgba(42,29,16,.4);background:var(--goldSoft)}
+.pphoto img{width:100%;height:100%;object-fit:cover;display:block;animation:kb 18s ease-in-out infinite alternate}
+@media (max-width:1100px){.pphoto{width:280px}}
 .bigseal svg{width:86px;height:86px}
 .bigseal img{width:100%;height:100%;border-radius:50%}
 
@@ -302,6 +305,8 @@ textarea{min-height:120px;resize:vertical}
 .head{margin-bottom:30px}
 .phero .wrap{grid-template-columns:minmax(0,1fr)}
 .bigseal{display:none}
+.pphoto{width:100%;aspect-ratio:16/11;border-radius:24px;border-width:6px;margin-top:6px}
+.pphoto img{object-position:50% 30%}
 .cta{grid-template-columns:minmax(0,1fr)}
 }
 @media (max-width:600px){

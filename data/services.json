@@ -44,7 +44,8 @@
    "family-visa",
    "immigration-applications",
    "visa-renewal-cancellation"
-  ]
+  ],
+  "photo_alt": "Happy travellers on a desert dune in the UAE"
  },
  {
   "slug": "family-visa",
@@ -92,7 +93,8 @@
    "visa-services",
    "emirates-id",
    "immigration-applications"
-  ]
+  ],
+  "photo_alt": "Happy family walking together outdoors"
  },
  {
   "slug": "company-formation",
@@ -139,7 +141,8 @@
    "tasheel-services",
    "visa-services",
    "documents-clearing"
-  ]
+  ],
+  "photo_alt": "Business partners shaking hands in an office"
  },
  {
   "slug": "gdrfa-services",
@@ -186,7 +189,8 @@
    "immigration-applications",
    "uae-ban-removal",
    "out-pass"
-  ]
+  ],
+  "photo_alt": "Sheikh Zayed Road skyline in Dubai"
  },
  {
   "slug": "documents-clearing",
@@ -230,7 +234,8 @@
    "tasheel-services",
    "company-formation",
    "gdrfa-services"
-  ]
+  ],
+  "photo_alt": "Signing and preparing official documents"
  },
  {
   "slug": "immigration-applications",
@@ -277,7 +282,8 @@
    "visa-renewal-cancellation",
    "gdrfa-services",
    "visa-services"
-  ]
+  ],
+  "photo_alt": "Traveller walking through a modern airport terminal"
  },
  {
   "slug": "emirates-id",
@@ -323,7 +329,8 @@
    "family-visa",
    "visa-renewal-cancellation",
    "immigration-applications"
-  ]
+  ],
+  "photo_alt": "Two smiling residents in traditional dress"
  },
  {
   "slug": "vehicle-approval",
@@ -369,7 +376,8 @@
    "documents-clearing",
    "company-formation",
    "gdrfa-services"
-  ]
+  ],
+  "photo_alt": "Handing over a car key"
  },
  {
   "slug": "uae-ban-removal",
@@ -414,7 +422,8 @@
    "gdrfa-services",
    "out-pass",
    "immigration-applications"
-  ]
+  ],
+  "photo_alt": "Traveller walking with a suitcase at sunrise"
  },
  {
   "slug": "out-pass",
@@ -459,7 +468,8 @@
    "uae-ban-removal",
    "gdrfa-services",
    "visa-services"
-  ]
+  ],
+  "photo_alt": "Smiling traveller with luggage at the airport"
  },
  {
   "slug": "tasheel-services",
@@ -505,7 +515,8 @@
    "company-formation",
    "documents-clearing",
    "visa-services"
-  ]
+  ],
+  "photo_alt": "Smiling worker wearing a safety helmet"
  },
  {
   "slug": "visa-renewal-cancellation",
@@ -552,6 +563,7 @@
    "immigration-applications",
    "emirates-id",
    "family-visa"
-  ]
+  ],
+  "photo_alt": "Open passport with stamps"
  }
 ]
