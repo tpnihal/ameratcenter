@@ -11,6 +11,7 @@ function remove_action() {}
 function do_action($h) { if (empty($GLOBALS['HOOKS'][$h])) return; ksort($GLOBALS['HOOKS'][$h]); foreach ($GLOBALS['HOOKS'][$h] as $fs) foreach ($fs as $f) if (is_callable($f)) $f(); }
 function add_theme_support() {} function register_nav_menus() {}
 function wp_enqueue_style() {} function wp_enqueue_script() {} function wp_dequeue_style() {}
+function is_user_logged_in() { return true; }
 function get_template_directory() { return $GLOBALS['THEME']; }
 function get_template_directory_uri() { return 'assets/..'; }
 function home_url($p = '/') { $p = trim($p, '/'); return $p === '' ? 'index.html' : str_replace('/', '--', $p) . '.html'; }
